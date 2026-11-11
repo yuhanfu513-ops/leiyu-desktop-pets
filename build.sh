@@ -8,7 +8,7 @@ if [[ ! -f Assets/clips.json || ! -f Assets/clips-helium.json || ! -f Assets/pai
 fi
 
 mkdir -p build
-swiftc -O -target arm64-apple-macosx14.0 -framework AppKit -framework AVFoundation Sources/main.swift -o build/LeiYuPet
+swiftc -O -target arm64-apple-macosx14.0 -framework AppKit -framework AVFoundation Sources/UpdateChecker.swift Sources/main.swift -o build/LeiYuPet
 
 for role in lei yu; do
     if [[ "$role" == lei ]]; then name="雷军桌宠"; else name="余承东桌宠"; fi

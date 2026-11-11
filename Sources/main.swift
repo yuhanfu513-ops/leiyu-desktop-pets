@@ -316,6 +316,7 @@ final class PetApp: NSObject, NSApplicationDelegate, AVAudioPlayerDelegate {
         if resetBags { bag=ShuffleBag();pairBag=ShuffleBag() }
     }
     func applicationDidFinishLaunching(_ notification:Notification) {
+        UpdateChecker.start(repository: "leiyu-desktop-pets")
         if !testing && NSRunningApplication.runningApplications(withBundleIdentifier:role.bundleID).contains(where:{$0.processIdentifier != getpid()}) { NSApp.terminate(nil);return }
         guard let image=NSImage(contentsOf:resources.appendingPathComponent("face.png")),image.size.width>0 else { fail("人物图片无法读取");return }
         do {

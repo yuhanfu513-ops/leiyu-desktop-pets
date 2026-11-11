@@ -160,3 +160,5 @@ python3 Tools/integration-test.py
 ## 许可
 
 代码与文档采用根目录的 MIT `LICENSE`。窗口与拖动交互参考 SunPet，保留其 `LICENSE-SunPet`。人物图片和音频素材不属于代码许可范围，权利归各自权利人。
+
+应用启动后及运行期间每天检查 GitHub Release；有新版本时询问是否打开发布页面，不自动下载或安装。无 Release 或网络不可用时不提示。
